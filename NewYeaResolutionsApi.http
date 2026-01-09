@@ -1,0 +1,6 @@
+@NewYeaResolutionsApi_HostAddress = http://localhost:5112
+
+GET {{NewYeaResolutionsApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
